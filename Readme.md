@@ -53,7 +53,7 @@ Interviewer/
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Kaustubh-Rathi/Projects/My_Medical_Chatbot)
+   git clone https://github.com/sid_shahare/Projects/My_Medical_Chatbot)
    cd My_Medical_Chatbot
    ```
 
